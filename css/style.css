@@ -142,3 +142,6 @@ details p{margin:0;padding:0 20px 18px}
 .card h3 em{display:block;margin-top:2px;font-size:.8rem;font-style:normal;font-weight:500;color:var(--text)}
 nav a{padding:8px 12px}
 .logo{background:linear-gradient(135deg,var(--peach),var(--rose));color:var(--ink);box-shadow:0 6px 16px rgba(244,179,203,.5)}
+img.logo{display:block;width:42px;height:42px;object-fit:cover;border-radius:50%;background:none;box-shadow:0 4px 12px rgba(53,49,106,.2)}
+.hero-logo{width:min(320px,72%)}
+.hero-logo img{mix-blend-mode:normal;-webkit-mask-image:none;mask-image:none;border-radius:50%;box-shadow:0 24px 60px rgba(53,49,106,.28)}

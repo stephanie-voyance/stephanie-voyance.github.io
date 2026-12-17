@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://stephanie-voyance.github.io/sitemap.xml
+Sitemap: https://veritedelinstant.com/sitemap.xml
